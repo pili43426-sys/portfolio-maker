@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # PortfolioMaker - AI Portfolio Generator
 
 A full-stack web app similar to cv2portfolio.in — dark SaaS UI with AI portfolio generation.
@@ -87,3 +88,6 @@ Open **http://localhost:5173** in your browser.
 - Resume upload (PDF/DOCX, max 5MB)
 - Credits system + referral program
 - Fully responsive layout
+=======
+# portfolio-maker
+>>>>>>> 03e66e86c2ca4697f93985d0fb783dcbc15677ec
